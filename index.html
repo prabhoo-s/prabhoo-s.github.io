@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YesPra Apps - Google Play Developer Profile</title>
+    <style>
+        :root {
+            --primary-color: #01875f;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-color: #202124;
+            --secondary-text: #5f6368;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--card-bg);
+            border-bottom: 1px solid #e0e0e0;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        header a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #01875f 0%, #005c40 100%);
+            color: white;
+            padding: 3.5rem 2rem;
+            text-align: center;
+        }
+
+        .hero h2 {
+            margin: 0 0 1rem 0;
+            font-size: 2.5rem;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 0 auto 1.5rem auto;
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        .btn-playstore {
+            display: inline-block;
+            background-color: #ffffff;
+            color: var(--primary-color);
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+            transition: background 0.2s;
+        }
+
+        .btn-playstore:hover {
+            background-color: #f1f3f4;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2.5rem auto;
+            padding: 0 1rem;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 3px solid var(--primary-color);
+            display: inline-block;
+            padding-bottom: 0.25rem;
+        }
+
+        .apps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .app-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .app-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+        }
+
+        .app-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .app-icon {
+            width: 56px;
+            height: 56px;
+            background-color: #e8f0fe;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        .app-info h3 {
+            margin: 0;
+            font-size: 1.1rem;
+        }
+
+        .app-info p {
+            margin: 0;
+            font-size: 0.85rem;
+            color: var(--secondary-text);
+        }
+
+        .app-desc {
+            font-size: 0.9rem;
+            color: var(--secondary-text);
+            margin-bottom: 1.5rem;
+        }
+
+        .app-link a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: var(--card-bg);
+            border-top: 1px solid #e0e0e0;
+            margin-top: 4rem;
+            color: var(--secondary-text);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>YesPra Apps</h1>
+        <a href="https://play.google.com/store/apps/developer?id=YesPra+Apps" target="_blank">Google Play Store &rarr;</a>
+    </header>
+
+    <section class="hero">
+        <h2>YesPra Apps</h2>
+        <p>Explore Android applications published on the Google Play Store.</p>
+        <a href="https://play.google.com/store/apps/developer?id=YesPra+Apps" target="_blank" class="btn-playstore">
+            Visit Developer Profile
+        </a>
+    </section>
+
+    <div class="container">
+        <h3 class="section-title">Applications</h3>
+        
+        <div class="apps-grid">
+            <!-- App 1 -->
+            <div class="app-card">
+                <div>
+                    <div class="app-header">
+                        <div class="app-icon">HK</div>
+                        <div class="app-info">
+                            <h3>Hindi Kahaniya</h3>
+                            <p>Entertainment</p>
+                        </div>
+                    </div>
+                    <p class="app-desc">Collection of popular Hindi stories and moral tales.</p>
+                </div>
+                <div class="app-link">
+                    <a href="https://play.google.com/store/apps/developer?id=YesPra+Apps" target="_blank">View on Google Play &rarr;</a>
+                </div>
+            </div>
+
+            <!-- App 2 -->
+            <div class="app-card">
+                <div>
+                    <div class="app-header">
+                        <div class="app-icon">TP</div>
+                        <div class="app-info">
+                            <h3>Tamil Hit Punch Dialogues</h3>
+                            <p>Entertainment</p>
+                        </div>
+                    </div>
+                    <p class="app-desc">Popular Tamil movie punch dialogues and audio clips.</p>
+                </div>
+                <div class="app-link">
+                    <a href="https://play.google.com/store/apps/developer?id=YesPra+Apps" target="_blank">View on Google Play &rarr;</a>
+                </div>
+            </div>
+
+            <!-- App 3 -->
+            <div class="app-card">
+                <div>
+                    <div class="app-header">
+                        <div class="app-icon">TC</div>
+                        <div class="app-info">
+                            <h3>Tamil Calendar 2026</h3>
+                            <p>Productivity</p>
+                        </div>
+                    </div>
+                    <p class="app-desc">Daily auspicious timings, Rahu Kalam, and festival dates.</p>
+                </div>
+                <div class="app-link">
+                    <a href="https://play.google.com/store/apps/developer?id=YesPra+Apps" target="_blank">View on Google Play &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 YesPra Apps. All rights reserved.</p>
+        <p><a href="https://play.google.com/store/apps/developer?id=YesPra+Apps" target="_blank">YesPra Apps on Google Play Store</a></p>
+    </footer>
+
+</body>
+</html>
